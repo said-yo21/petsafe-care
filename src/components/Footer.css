@@ -26,6 +26,13 @@
   font-size: 0.875rem;
   color: rgba(255, 255, 255, 0.45);
   line-height: 1.6;
+  margin-bottom: 0.625rem;
+}
+
+.footer__about {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.55);
+  line-height: 1.75;
   margin-bottom: 1.375rem;
 }
 

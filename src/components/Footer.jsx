@@ -16,7 +16,8 @@ function Footer() {
             <span>{BUSINESS.name}</span>
           </a>
           <p className="footer__tagline">{BUSINESS.tagline}</p>
-          <a
+          <p className="footer__about">{BUSINESS.aboutDescription}</p>
+          <
             href={whatsappUrl}
             className="btn btn--whatsapp footer__cta"
             target="_blank"

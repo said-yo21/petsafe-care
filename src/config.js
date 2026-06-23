@@ -17,7 +17,9 @@ export const BUSINESS = {
   email: 'rojasgarayjoseignacio@gmail.com',
   location: 'Los Olivos, Lima, Perú',
   hours: '7:00 a.m. – 8:00 p.m.',
-  hoursDetail: 'Lunes a Domingo, 7:00 a.m. – 8:00 p.m.',
+  hoursDetail: 'Lunes a Sábado, 7:00 a.m. – 8:00 p.m.',
+  aboutDescription:
+    'Somos un centro integral de cuidado para mascotas en Los Olivos, Lima. Brindamos hospedaje, paseos, baños y movilidad con personal capacitado y mucho amor. Tu mascota es nuestra prioridad.',
 }
 
 export const SERVICES = [
