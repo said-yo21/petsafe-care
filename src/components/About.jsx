@@ -38,14 +38,15 @@ function About() {
           </ul>
         </div>
 
-        <div className="about__visual" aria-hidden="true">
-          <div className="about__img-placeholder">
-            <span className="about__img-emoji">🐕</span>
-            <p className="about__img-caption">Tu mascota, nuestra prioridad</p>
-            <p className="about__img-note">
-              Añade tu foto aquí:<br />
-              <code>public/images/guarderia-mascotas-lima.webp</code>
-            </p>
+        <div className="about__visual">
+          <div className="about__img-wrap">
+            <img
+              src="/images/logo-petsafe-care.png"
+              alt="Logo PetSafe Care — Guardería de mascotas en Los Olivos, Lima"
+              className="about__logo-img"
+              width="480"
+              height="480"
+            />
           </div>
           <div className="about__badge about__badge--bl">
             <span>🏠</span>

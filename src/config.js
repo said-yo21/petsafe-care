@@ -109,3 +109,4 @@ export const BENEFITS = [
 
 // Cambia esta URL cuando obtengas tu link de Vercel o dominio propio
 export const SITE_URL = 'https://petsafe-care.vercel.app'
+// ✅ URL actualizada con el link real de Vercel

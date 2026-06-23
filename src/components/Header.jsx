@@ -29,7 +29,13 @@ function Header() {
     <header className={`header${isScrolled ? ' header--scrolled' : ''}`}>
       <div className="container header__inner">
         <a href="#inicio" className="header__logo" aria-label="PetSafe Care — Inicio">
-          <span aria-hidden="true">🐾</span>
+          <img
+            src="/images/logo-petsafe-care.png"
+            alt="PetSafe Care"
+            className="header__logo-img"
+            width="44"
+            height="44"
+          />
           <span className="header__logo-text">{BUSINESS.name}</span>
         </a>
 
